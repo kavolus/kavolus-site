@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kavolus.com/sitemap.xml
